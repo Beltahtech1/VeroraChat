@@ -13,7 +13,8 @@ VeroraChat is a responsive static HTML front-end prototype. The root `index.html
 ## Included prototype screens
 
 - Responsive landing page and signup/login interface.
-- Browser-local demo account profile and payout preferences.
+- Browser-local demo accounts with expanded member profiles (country, languages, bio, preferred task, availability) and payout preferences.
+- Member dashboard with proposed task categories and example rates ($8–$12 per approved task), a $13 withdrawal threshold display, and Till 7968544 payment-reference display.
 - Discovery page with sample conversation categories and illustrative profile cards.
 - Profile detail pages and an activation-checkout preview with example access-fee amounts.
 - Payout preference fields for M-Pesa, PayPal, crypto receiving addresses, and bank transfers.
@@ -25,7 +26,8 @@ This is **not yet a production account or payments service**:
 - Demo accounts and profile/payout preferences use the current browser's local storage. They are not securely stored server-side, shared across devices, or protected by production authentication.
 - Discovery profiles are illustrative samples, not verified real or active members.
 - Access fees shown on sample profiles are placeholders. No payment is collected, no STK Push is initiated, no manual transaction code is verified, and chat access is not unlocked by this prototype.
-- No guaranteed earnings are represented. Any future chat compensation must be real, documented, and accurately disclosed before users pay an access fee.
+- Task rates are illustrative proposals only, not guaranteed earnings. The demo shows $8–$12 per approved task and a $13 withdrawal threshold, but no earnings balance, task approval, or withdrawals are processed.
+- Till 7968544 is shown as a payment collection reference only. It is not configured as a withdrawal destination or verified payment integration. Confirm ownership and payment purpose before collecting funds.
 - Do not request or store M-Pesa PINs, PayPal passwords, crypto private keys, or recovery phrases.
 
 Before launch, implement server-side authentication and a database, consent/age verification and moderation, a real Safaricom Daraja STK Push integration with signed/verified callbacks and server-side transaction checks, and a support/refund process. Keep provider credentials on the server. A manual M-Pesa receipt or transaction code must be checked with the payment provider before any account is activated.
